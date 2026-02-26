@@ -1,0 +1,32 @@
+# Node and Python virtual envs
+node/
+node_modules/
+**/node_modules/
+.next/
+
+# Python
+myenv/
+venv/
+.venv/
+env/
+ENV/
+*.py[cod]
+__pycache__/
+*.egg-info/
+pip-wheel-metadata/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
