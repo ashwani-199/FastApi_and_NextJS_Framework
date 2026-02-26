@@ -9,11 +9,12 @@ const Posts = ({ promise }) => {
   return (
     <div className="flex flex-col items-center mt-8">
         {posts.map(post => (
-          <div key={post.patient_id} className="w-full max-w-2xl p-4 mb-4 border rounded shadow">
-            
-            <h2 className="text-xl text-indigo-600">{post.name}</h2>
-            <p>{post.verdict}</p>
-            <Link href={`/blog/${post.patient_id}`} className="text-blue-500 hover:underline">Read More</Link>
+          <div key={post.patient_id} className="w-full max-w-2xl mb-4 p-4 border rounded shadow">
+            <h2 className="text-2xl font-bold mb-2">{post.name}</h2>
+            <p className="text-gray-700 mb-4">{post.verdict}</p> 
+            <Link href={`/blog/${post.patient_id}`} className="text-blue-500 hover:underline">
+              PATIENT DETAILS
+            </Link>
           </div>
         ))}
       </div>

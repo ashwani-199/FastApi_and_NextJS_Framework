@@ -1,4 +1,4 @@
-
+"use server";
 import { Suspense } from "react";
 // Dynamically import the Posts component
 import Posts from "./components/posts";
