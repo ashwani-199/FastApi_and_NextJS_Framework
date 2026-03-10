@@ -36,13 +36,11 @@ export default function RootLayout({ children }) {
 
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body>
         <nav className="flex gap-4 bg-gray-800 p-4">
-          {renderLink("/", "LOGO")}
-          {renderLink("/", "Home")}
-          {renderLink("/blog", "Patients", "mr-0")}
+          {renderLink("/", "Patient Management System")}
+          {renderLink("/", "Add Patient")}
+          {renderLink("/blog", "All Patients", "mr-0")}
         </nav>
         {children}
       </body>

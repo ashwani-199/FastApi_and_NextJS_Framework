@@ -54,6 +54,7 @@ export default function PatientForm() {
 
     return (
         <div className="max-w-md mx-auto mt-10 p-4 border rounded shadow">
+            
             <h2 className="text-xl font-bold mb-4">Create Patient</h2>
             <form className="space-y-3" onSubmit={createPatient}>
                 {Object.keys(formData).map((field) => (

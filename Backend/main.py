@@ -1,5 +1,3 @@
-from ast import If
-
 from fastapi import FastAPI, Path, HTTPException, Query, Depends
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, computed_field
@@ -12,12 +10,27 @@ from fastapi.middleware.cors import CORSMiddleware
 import json
 
 
-app = FastAPI()
+app = FastAPI(
+    description="An API for managing patient records, including creating, viewing, updating, and deleting patient information.",
+    title="Patient Management System API",
+    version="1.0.0",
+    contact={
+        "name": "Ashwani Kumar",
+        "url": "https://github.com/ashwani-199/patient-management-system-api",
+    },
+    swagger_ui_parameters={
+        "syntaxHighlight.theme": "monokai",
+        "layout": "BaseLayout",
+        "filter": True,
+        "tryItOutEnabled": True,
+        "onComplete": "Ok"
+    },
+)
 
 # Add CORS middleware
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],  # Allow all origins (for development only)
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],  # Allow all origins (for development only)
     allow_credentials=True,
     allow_methods=["*"],  # Allow all HTTP methods
     allow_headers=["*"],  # Allow all headers
